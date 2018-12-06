@@ -10,3 +10,5 @@
 * A4: SDA
 * A5: SCL
 * RX1: RXD
+## Miscellaneous
+May be a good idea to use Reset pin to implement soft kill switch.
