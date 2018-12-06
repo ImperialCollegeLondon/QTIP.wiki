@@ -11,4 +11,4 @@
 * A5: SCL
 * RX1: RXD
 ## Miscellaneous
-May be a good idea to use Reset pin to implement soft kill switch.
+* May be a good idea to use Reset pin to implement soft kill switch.
